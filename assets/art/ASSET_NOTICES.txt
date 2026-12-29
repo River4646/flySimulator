@@ -1,0 +1,19 @@
+蚊命倒计时 · 美术检查版 / 001C / 2026-11-08
+
+人物来源：开发者提供的 assets/charactor/m1.vrm、model.vroid。
+原文件完整保留。静态睡姿、闭眼、被下网格显示裁切为工程内派生版本。
+未使用插件仓库的任何示例人物。
+
+家具、房间、布料网格、色板与 Compatibility 卡通材质：本项目使用 Godot 制作。
+character_toon.gdshader 使用原人物 base/shade 图集，不包含完整 MToon 特性。
+
+制作时使用的 VRM 导入器与 MToon 插件：
+https://github.com/V-Sekai/godot-vrm
+VRM 2.0.1, e15199f980064028bfa4fbee5e70dddb82dd55c3
+https://github.com/V-Sekai/Godot-MToon-Shader
+MToon 3.4.0, 7aaabd21eb7ac9734c82053bad69f16fce6c33ea
+工程中的插件 MIT 许可随各自 addons 目录保留。
+VRM 导入器局部修正 secondary 节点存在性检查；MToon 源插件未修改。
+
+Godot Engine: MIT License, https://godotengine.org/license/
+本文件记录本次检查版本的来源与制作方式，不改变原人物的授权条款。

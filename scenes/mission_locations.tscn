@@ -1,0 +1,36 @@
+[gd_scene format=3]
+
+[node name="MissionLocations" type="Node3D"]
+
+[node name="Spawns" type="Node3D" parent="."]
+
+[node name="Bedside" type="Marker3D" parent="Spawns"]
+position = Vector3(1.70, 2.70, -3.12)
+rotation = Vector3(0, -1.18, 0)
+metadata/label = "床边"
+
+[node name="OpenFloor" type="Marker3D" parent="Spawns"]
+position = Vector3(0.30, 3.15, 2.25)
+rotation = Vector3(0, -0.41, 0)
+metadata/label = "房间过道"
+
+[node name="ReadingCorner" type="Marker3D" parent="Spawns"]
+position = Vector3(-3.65, 3.05, -1.25)
+rotation = Vector3(0, -1.18, 0)
+metadata/label = "阅读角外侧"
+
+[node name="Exits" type="Node3D" parent="."]
+
+[node name="Window" type="Marker3D" parent="Exits"]
+position = Vector3(-4.60, 2.40, -6.30)
+metadata/label = "窗帘旁"
+
+[node name="Shelf" type="Marker3D" parent="Exits"]
+position = Vector3(-7.32, 3.15, -1.95)
+rotation = Vector3(0, 1.5707963, 0)
+metadata/label = "书架前"
+
+[node name="Door" type="Marker3D" parent="Exits"]
+position = Vector3(4.25, 2.75, 5.83)
+rotation = Vector3(0, 3.1415927, 0)
+metadata/label = "门边过道"

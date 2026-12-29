@@ -1,0 +1,19 @@
+# Godot
+.godot/
+export_templates/
+feature_profiles/
+*.translation
+
+# 本地构建与验证产物
+交付/
+build/
+diagnostics/
+docs/evidence/
+*.exe
+*.pck
+*.log
+~$*
+
+# 系统文件
+.DS_Store
+Thumbs.db
